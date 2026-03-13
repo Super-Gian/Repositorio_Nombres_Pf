@@ -1,15 +1,15 @@
-package Examen_Final; // Esto debe ser la primera línea
+package Examen_Final;
 
-import java.util.Scanner; // El import va aquí, FUERA de la clase
+import java.util.Scanner;
 
-public class Examen_Final { // Solo una clase pública con el nombre del archivo
+public class Examen_Final {
 
     public static void main(String[] args) {
-        // Todo tu código debe ir dentro de estas llaves del main
         Scanner leer = new Scanner(System.in);
         
         String nombre;
-        double compra1, compra2, compra3, tc, pc;
+        // Agregamos compra4 a las variables
+        double compra1, compra2, compra3, compra4, tc, pc;
         
         System.out.print("Ingrese el nombre del cliente: ");
         nombre = leer.nextLine();
@@ -22,13 +22,18 @@ public class Examen_Final { // Solo una clase pública con el nombre del archivo
         
         System.out.print("Ingrese la compra 3: ");
         compra3 = leer.nextDouble();
+
+        // --- ESTA ES LA MODIFICACIÓN ---
+        System.out.print("Ingrese la compra 4 (Nueva): ");
+        compra4 = leer.nextDouble();
         
-        tc = compra1 + compra2 + compra3;
-        pc = tc / 3;
+        tc = compra1 + compra2 + compra3 + compra4; // Sumamos la cuarta compra
+        pc = tc / 4; // Dividimos entre 4 para el nuevo promedio
+        // -------------------------------
         
-        System.out.println("\n--- Resultados ---");
+        System.out.println("\n--- Resultados Actualizados ---");
         System.out.println("Cliente: " + nombre);
         System.out.println("Total (tc): " + tc);
         System.out.println("Promedio (pc): " + pc);
-    } // Cierre del main
-} // Cierre de la clase
+    }
+}
